@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Felipinas Shop</title>
+    <link rel="stylesheet" href="ordernow.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+<header class="shop-header">
+    <a href="index.html" class="home-btn">
+        <i class="ph ph-house-line"></i>
+    </a>
+    <br>
+    <h1>Our Premium Collection</h1>
+    <div class="cart-icon" onclick="toggleCart()">
+        <i class="ph ph-shopping-cart-simple"></i> <span id="cart-count">0</span>
+    </div>
+</header>
+
+<div id="cart-sidebar" class="cart-sidebar">
+    <span class="close-btn" onclick="toggleCart()">&times;</span>
+    <h2>Your Cart</h2>
+    <div id="cart-items-list"></div>
+    <div class="cart-total">Total: ₱<span id="cart-total">0</span></div>
+    <button class="checkout-btn" onclick="checkout()">Checkout Now</button>
+</div>
+
+<div class="products-container" id="productGrid">
+    </div>
+
+<div id="product-overlay" class="overlay">
+    <div class="overlay-content">
+        <span class="close-btn" onclick="closeOverlay()">&times;</span>
+        <div class="slider">
+            <button class="nav prev" onclick="moveSlide(-1)">❮</button>
+            <img id="main-slider-img" src="prod1.jpg" alt="Gallery">
+            <button class="nav next" onclick="moveSlide(1)">❯</button>
+        </div>
+        <h2 id="modal-title">Product Name</h2>
+        <p id="modal-desc">Detailed description here.</p>
+    </div>
+</div>
+
+<script src="ordernow.js"></script>
+</body>
+</html>

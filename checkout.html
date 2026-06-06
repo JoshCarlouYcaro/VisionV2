@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="checkout.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="checkout-page">
+        <a href="ordernow.html" class="back-btn">
+            <i class="ph ph-arrow-left"></i> Back to Shop
+        </a>
+
+        <div class="checkout-main-content">
+            <form action="https://formspree.io/f/maqkzdnq" method="POST" class="form-container">
+                
+                <div class="summary-section">
+                    <h3>Your Order <span id="cart-count-badge" class="cart-count">0</span></h3>
+                    <div id="display-cart"></div>
+                    <hr>
+                    <h2 id="total-price"></h2>
+                    <textarea name="Order_Details" id="order-summary" style="display:none;"></textarea>
+                </div>
+
+                <div class="details-section">
+                    <h2>Contact Information</h2>
+                    <input type="email" name="email" placeholder="Enter Email Address" required>
+                    
+                    <h2>Delivery Address</h2>
+                    <div class="row">
+                        <input type="text" name="firstname" placeholder="First name" required>
+                        <input type="text" name="lastname" placeholder="Last name" required>
+                    </div>
+                    <input type="text" name="address" placeholder="Address" required>
+                    <input type="text" name="city" placeholder="City" required>
+                    <input type="text" name="postal_code" placeholder="Postal code">
+                    <select name="region" id="region">
+                        <option value="" disabled selected>Region</option>
+                        <option value="NCR">National Capital Region (NCR)</option>
+                        <option value="CAR">Cordillera Administrative Region (CAR)</option>
+                        <option value="Region I">Region I (Ilocos Region)</option>
+                        <option value="Region II">Region II (Cagayan Valley)</option>
+                        <option value="Region III">Region III (Central Luzon)</option>
+                        <option value="Region IV-A">Region IV-A (CALABARZON)</option>
+                        <option value="MIMAROPA">Region IV-B (MIMAROPA)</option>
+                        <option value="Region V">Region V (Bicol Region)</option>
+                        <option value="Region VI">Region VI (Western Visayas)</option>
+                        <option value="Region VII">Region VII (Central Visayas)</option>
+                        <option value="Region VIII">Region VIII (Eastern Visayas)</option>
+                        <option value="Region IX">Region IX (Zamboanga Peninsula)</option>
+                        <option value="Region X">Region X (Northern Mindanao)</option>
+                        <option value="Region XI">Region XI (Davao Region)</option>
+                        <option value="Region XII">Region XII (SOCCSKSARGEN)</option>
+                        <option value="Region XIII">Region XIII (Caraga)</option>
+                        <option value="BARMM">BARMM (Bangsamoro Autonomous Region)</option>
+                    </select>
+                    <input type="tel" name="phone" placeholder="Phone Number" required>
+
+                    <button type="submit" class="pay-btn">Complete Purchase</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="checkout.js"></script>
+</body>
+</html>
